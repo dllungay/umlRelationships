@@ -17,12 +17,18 @@ class Student(Person):
     def study(self):
         print(f"{self.name} is studying.")
 
+    def role(self):
+        print(f"{self.name} is a student.")
+
 class Teacher(Person):
     def __init__(self, name, age):
         super().__init__(name, age)
 
     def teach(self):
         print(f"{self.name} is teaching.")
+
+    def role(self):
+        print(f"{self.name} is a teacher.")
 
 person1 = Person("Lina", 20)
 student1 = Student("Lina", 20)
@@ -32,6 +38,8 @@ person1.get_info()
 print("")
 student1.get_info()
 student1.study()
+student1.role()
 print("")
 teacher1.get_info()
 teacher1.teach()
+teacher1.role()
