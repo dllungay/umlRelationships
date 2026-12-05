@@ -76,3 +76,24 @@ print("")
 gcounselor1.get_info()
 gcounselor1.assist_students()
 gcounselor1.role()
+print("")
+people = [student1, teacher1, principal1]
+for person in people:
+    person.role()
+
+#Reflection:
+
+#How does encapsulation protect information in the Person class?
+#It hides sensitive attributes using private variables so outside code can only access or modify them safely through controlled methods.
+
+#How does Student inherit features from Person?
+#student is defined as student(person) which means it inherits all the attributes and methods of the Person class.
+
+#Why can role() produce different results for different objects?
+#Because role() is an abstract method that is implemented differently in each subclass allowing for polymorphism.
+
+#Why is Person made an abstract class?
+#So we wont make generic Person objects directly and so we can make sure that all subclasses implement role().
+
+#How do the four pillars work together in this program?
+#Abstraction sets the blueprint encapsulation protects the data inheritance shares code across subclasses and polymorphism lets each subclass use the same method name differently.
