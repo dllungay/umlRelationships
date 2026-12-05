@@ -1,4 +1,6 @@
-class Person:
+from abc import ABC, abstractmethod
+
+class Person(ABC):
     def __init__(self, name, age):
         self.name = name
         self.__age = age
@@ -9,6 +11,10 @@ class Person:
         
     def get_info(self):
         print(f"Name: {self.name}\n Age: {self.get_age()}")
+
+    @abstractmethod
+    def role(self):
+        pass
 
 class Student(Person):
     def __init__(self, name, age):
@@ -30,12 +36,9 @@ class Teacher(Person):
     def role(self):
         print(f"{self.name} is a teacher.")
 
-person1 = Person("Lina", 20)
 student1 = Student("Lina", 20)
 teacher1 = Teacher("Mona", 30)
 
-person1.get_info()
-print("")
 student1.get_info()
 student1.study()
 student1.role()
