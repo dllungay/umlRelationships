@@ -36,8 +36,19 @@ class Teacher(Person):
     def role(self):
         print(f"{self.name} is a teacher.")
 
+class Principal(Person):
+    def __init__(self, name, age):
+        super().__init__(name, age)
+
+    def role(self):
+        print(f"{self.name} is the principal.")
+
+    def manage_school(self):
+        print(f"{self.name} is managing the school.")
+
 student1 = Student("Lina", 20)
 teacher1 = Teacher("Mona", 30)
+principal1 = Principal("Mr.X", 55)
 
 student1.get_info()
 student1.study()
@@ -46,3 +57,7 @@ print("")
 teacher1.get_info()
 teacher1.teach()
 teacher1.role()
+print("")
+principal1.get_info()
+principal1.manage_school()
+principal1.role()
